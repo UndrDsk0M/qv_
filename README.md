@@ -11,4 +11,8 @@ if you answer wrong your pc will turn off
 ![image](https://github.com/user-attachments/assets/d8f9116e-f34e-452e-9413-7ff9974f721d)
 
 
-once i played a prank in school with this 
+once i played a prank in school with this
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
